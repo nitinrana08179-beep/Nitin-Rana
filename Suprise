@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Chetna ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #333;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 420px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background-color: #ddd;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Chetna ❤️</h1>
+  <p>
+    I could’ve just texted you… but you deserve something a little different ✨  
+    So here it is—  
+    <br><br>
+    Would you go on a cute coffee date with me? ☕  
+    Good conversations, soft laughs, and maybe me trying to impress you a little 😌
+  </p>
+
+  <button class="yes" onclick="yesClicked()">Yes 💖</button>
+  <button class="no" onclick="moveButton()">No 🙈</button>
+</div>
+
+<script>
+  function yesClicked() {
+    document.body.innerHTML = `
+      <div style="text-align:center; color:white;">
+        <h1>Okay this made my day 🥰</h1>
+        <p>
+          Now I officially have to plan something perfect for you, Chetna ❤️<br>
+          Get ready… this is going to be special ✨
+        </p>
+      </div>
+    `;
+  }
+
+  function moveButton() {
+    const btn = document.querySelector('.no');
+    btn.style.position = 'absolute';
+    btn.style.top = Math.random() * window.innerHeight + 'px';
+    btn.style.left = Math.random() * window.innerWidth + 'px';
+  }
+</script>
+
+</body>
+</html>
